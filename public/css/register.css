@@ -1,0 +1,144 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@700&display=swap');
+body {
+    margin: 0;
+    padding: 0;
+    background-image: url(../img/background.png);
+    background-attachment: fixed;
+    background-size: cover;
+}
+
+.container {
+    width: 57.2916666%;
+    margin: auto;
+    padding: 0;
+    /* background-color: black; */
+    margin-top: 15px;
+    border-radius: 90px 0px 90px 0px;
+    overflow: hidden;
+    display: flex;
+    border: #39A7FF solid 7px;
+}
+
+.icon-img {
+    width: 36.3636%;
+    display: block;
+    margin: auto;
+    margin-top: 9.0909%;
+}
+.profil-img {
+    width: 36.3636%;
+    display: block;
+    margin: auto;
+    margin-top: 9.0909%;
+    margin-bottom: 20px;
+}
+h1{
+    font-family: 'Montserrat',sans-serif;
+    color: #39A7FF;
+    margin: auto;
+    padding: 0;
+    text-align: center;
+    margin-bottom: 15px;
+}
+.hidepw{
+    width: 30px;
+    padding: 0;
+    margin: 0;
+    position: relative;
+    top: 10px;
+}
+
+.left-side {
+    margin: 0;
+    padding: 0;
+    width: 550px;
+    background-size: cover;
+    position: relative;
+    background-color: white;
+}
+
+.right-side {
+    /* display: flex; */
+    margin: 0;
+    padding: 0;
+    width: 550px;
+    background-color: white;
+    z-index: 2;
+    position: relative;
+}
+
+p{
+    font-family: 'Montserrat', sans-serif;
+    color: #39A7FF;
+}
+
+input:not([type="file"]){
+    box-sizing: border-box;
+    background-color: #E0F4FF;
+    border: #39A7FF solid 2px;
+    height: 30px;
+    width: 250px;
+    border-radius: 5px;
+    display: inline;
+    color: #244a69;
+}
+
+.left-side input{
+    margin-bottom: 25px;
+}
+
+p, input{
+    margin-top: 0px;
+    margin-bottom: 0px;
+}
+
+.input-email{
+    margin-bottom: 30px;
+}
+
+.input-confirm-password{
+    margin-bottom: 20px;
+}
+
+button{
+    background-color: #B4FBFF;
+    height: 27px;
+    width: 90px;
+    border-radius: 10px;
+    border: #667AE5 solid 2px;
+    font-weight: bold;
+    margin: auto;
+    display: block;
+    margin-bottom: 20px;
+}
+
+p, input{
+    margin-left: 40px;
+}
+
+a{
+    margin-left: 40px;
+    font-family: 'Montserrat', sans-serif;
+    text-decoration: none;
+    margin-bottom: 20px;
+    position: relative;
+}
+
+.left-text{
+    margin-top: 60%;
+    margin-left: 20px;
+    color: black;
+    font-size: 70px;
+    width: 90px;
+    margin-bottom: 0;
+    position: relative;
+}
+
+.left-side .input-birth-date{
+    margin-bottom: 21%;
+}
+.profil-img{
+    border-radius: 50%;
+    width: 100px;
+    height: 100px;
+}

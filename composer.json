@@ -1,0 +1,19 @@
+{
+    "name": "faizfhri/pekerja-serabutan",
+    "description": "A marketplace for freelance services, built with CodeIgniter 4",
+    "type": "project",
+    "require": {
+        "php": "^7.4 || ^8.0",
+        "codeigniter4/framework": "~4.4.3"
+    },
+    "autoload": {
+        "exclude-from-classmap": [
+            "**/Database/Migrations/**"
+        ]
+    },
+    "config": {
+        "optimize-autoloader": true,
+        "preferred-install": "dist",
+        "sort-packages": true
+    }
+}
